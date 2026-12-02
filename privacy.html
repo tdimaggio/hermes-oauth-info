@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Hermes (Personal Assistant)</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 5rem; line-height: 1.65;
+  }
+  h1 { font-size: 1.8rem; margin-bottom: .25rem; }
+  .sub { color: #6b7280; margin-top: 0; font-size: .95rem; }
+  h2 { margin-top: 2.25rem; font-size: 1.2rem; }
+  code { background: rgba(127,127,127,.18); padding: .12em .35em; border-radius: 4px; font-size: .92em; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid rgba(127,127,127,.3); font-size: .9rem; color: #6b7280; }
+  a { color: #2563eb; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="sub">Application: <strong>Hermes</strong> — personal AI assistant · Operator: Tony DiMaggio · Last updated: 2 December 2026</p>
+
+<h2>1. Scope of this policy</h2>
+<p>
+  <strong>Hermes</strong> is a private, single-user application. It has exactly one user: its owner,
+  Tony DiMaggio. It is not a public service, has no sign-up, and is not made available to any other
+  person. This policy explains how the application accesses, uses, stores, and shares Google user data
+  belonging to that single owner.
+</p>
+
+<h2>2. What Google user data is accessed</h2>
+<p>When the owner authorizes the application, it may access the following data <em>from the owner's own
+Google Account only</em>:</p>
+<ul>
+  <li><strong>Gmail (read-only)</strong> — message metadata, headers, and body text needed to search,
+      summarize, and report on the owner's mail. The application cannot send, delete, or modify mail.</li>
+  <li><strong>Google Calendar (read/write)</strong> — event details, to list schedules and, at the
+      owner's explicit request, create or delete events on the owner's own calendar.</li>
+  <li><strong>Google Drive (read-only, plus file-scoped write)</strong> — file names, metadata, and
+      contents the owner explicitly asks about; and the ability to create and manage files that this
+      application itself creates (encrypted backups) within the owner's own Drive.</li>
+  <li><strong>Google Docs and Sheets (read-only)</strong> — document and spreadsheet contents the owner
+      asks about.</li>
+</ul>
+<p>
+  The application does not request access to Google Contacts, Google Photos, or any other Google product.
+</p>
+
+<h2>3. How the data is used</h2>
+<p>
+  Data is used for one purpose only: answering the owner's own requests, on the owner's own hardware.
+  Typical uses are producing a daily summary of the owner's calendar and unread mail, searching the
+  owner's own documents, and generating reports from data the owner already owns.
+</p>
+<p>
+  Google user data is <strong>never</strong> used for advertising, profiling, analytics, credit or
+  lending decisions, resale, or training of machine-learning models. No human other than the owner
+  reads it.
+</p>
+
+<h2>4. Storage and security</h2>
+<ul>
+  <li>OAuth credentials (access and refresh tokens) are stored on the owner's personal Linux host in a
+      file readable only by the owner's own operating-system account (permissions <code>0600</code>).</li>
+  <li>Retrieved content is processed in memory or held in a local conversation database on the same
+      host, owned and controlled by the owner.</li>
+  <li>Any backup archives uploaded to the owner's own Google Drive are encrypted on the host
+      (<code>AES-256</code>) <em>before</em> upload; the passphrase is held locally by the owner and
+      is not stored in Drive.</li>
+  <li>Credentials can be revoked at any time by the owner, which immediately cuts off access.</li>
+</ul>
+
+<h2>5. Sharing and disclosure</h2>
+<p>
+  Google user data is <strong>not sold, rented, traded, or shared</strong> with any third party. It is
+  not transferred to any other company, service, or individual. The only outbound transmission is the
+  owner's own requested output delivered to the owner's own private chat account (Telegram or Discord),
+  using that platform's own encrypted transport.
+</p>
+<p>
+  No Google user data is used to develop, improve, or train generalized or non-personalized AI/ML
+  models, in line with Google's Limited Use requirements.
+</p>
+
+<h2>6. Retention and deletion</h2>
+<p>
+  Local copies of retrieved data remain on the owner's host until the owner deletes them; the owner can
+  delete conversation history at any time. Revoking the application's access in the owner's Google
+  Account (Security → Third-party apps with account access) removes the tokens and stops all further
+  access. Uploaded backup archives can be deleted by the owner directly from Drive.
+</p>
+
+<h2>7. Limited Use disclosure</h2>
+<p>
+  Hermes's use and transfer to any other app of information received from Google APIs will adhere to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API
+  Services User Data Policy</a>, including the Limited Use requirements.
+</p>
+
+<h2>8. Changes</h2>
+<p>
+  Because this application has a single user who is also its operator, changes to this policy are
+  recorded here with an updated date.
+</p>
+
+<h2>9. Contact</h2>
+<p>
+  Questions about this policy: <a href="mailto:tdimaggio@gmail.com">tdimaggio@gmail.com</a><br>
+  Application home: <a href="./">Hermes — Personal Assistant</a>
+</p>
+
+<footer>
+  Hermes is a personal, single-user application operated by Tony DiMaggio. No third-party users exist.
+</footer>
+
+</body>
+</html>
