@@ -34,7 +34,7 @@
   <li>Reads the owner's own Gmail messages to summarize, search, and surface items the owner asks about.</li>
   <li>Reads the owner's own Google Calendar to report schedules and prepare daily briefs.</li>
   <li>Reads files in the owner's own Google Drive and Google Docs/Sheets to answer questions about them.</li>
-  <li>Optionally uploads encrypted, owner-generated backup archives to the owner's own Drive.</li>
+  <li>Drive backup uploads are planned but not yet implemented.</li>
   <li>Delivers results back to the owner through a private chat interface (Telegram or Discord) that
       only the owner's own account ID is permitted to use.</li>
 </ul>
@@ -42,8 +42,9 @@
 <h2>Why it requests Google account access</h2>
 <p>
   Access is requested solely so the owner can query their own mailbox, calendar, and documents in
-  natural language. No Google user data is used for advertising, profiling, model training, resale, or
-  any purpose beyond answering the owner's own requests on the owner's own machine.
+  natural language. Depending on the request and configuration, relevant content may be sent to external
+  AI model providers for processing and to messaging services to deliver results. See the privacy policy
+  for details.
 </p>
 
 <h2>Privacy</h2>
